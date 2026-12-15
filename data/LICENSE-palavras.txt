@@ -1,0 +1,3 @@
+data/palavras.txt é derivado de FrequencyWords (https://github.com/hermitdave/FrequencyWords), Copyright (c) 2016 Hermit Dave, lista content/2018/pt_br/pt_br_50k.txt, gerada a partir de legendas do OpenSubtitles (http://www.opensubtitles.org/).
+Conteúdo licenciado sob Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+Alterações: mantidas só palavras com letras do português, removidos palavrões, palavras comuns em inglês e repetições; mantidas as 40.000 primeiras por frequência. Esta lista derivada também é distribuída sob CC BY-SA 4.0.

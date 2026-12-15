@@ -1,0 +1,4 @@
+data-src/
+tools/out/
+tools/render/
+tools/tmp-*

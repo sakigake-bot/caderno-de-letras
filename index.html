@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b0a0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Letras">
+<meta name="description" content="Caderno de Letras — escreva letras com contagem de sílabas, rimas e métricas. Tudo fica no seu aparelho.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'">
+<title>Caderno de Letras</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <img src="icons/mark.svg" class="logo" alt="">
+  <div class="titles">
+    <div class="app">Caderno de Letras</div>
+    <button id="songName" class="proj" data-act="songs">…</button>
+  </div>
+  <button class="icon-btn" data-act="export" aria-label="Exportar">⇪</button>
+  <button class="icon-btn" data-act="help" aria-label="Como usar">?</button>
+</header>
+<main id="view"></main>
+<nav class="tabs" id="tabs"></nav>
+<div id="sheet" class="sheet hidden"></div>
+<div id="toast" class="toast"></div>
+<script src="js/silabas.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
